@@ -1,6 +1,6 @@
 ## Hi, I'm Kostas
 
-I'm an agronomist based in Berlin. For the past several years I've worked in agtech startups: Plantix, Stenon and most recently SKYFLD / Helm Ag, where I was VP of Agronomy.
+I'm an agronomist based in Berlin. For the past several years I've worked in agtech startups: Plantix, Stenon and most recently SKYFLD // Helm Ag, where I was VP of Agronomy.
 
 A big part of that work was sitting between the field and the data. I checked model outputs against what was actually happening on farms, ran field and calibration campaigns in Brazil and Europe, and helped shape the agronomic logic behind satellite-based products.
 
